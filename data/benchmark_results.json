@@ -1,0 +1,159 @@
+{
+  "mlkem": [
+    {
+      "variant": "512",
+      "keygen": {
+        "name": "ML-KEM-512 KeyGen",
+        "mean_ms": 0.025061144680000088,
+        "std_ms": 0.010672450495472283,
+        "min_ms": 0.022903,
+        "max_ms": 0.653248
+      },
+      "encap": {
+        "name": "ML-KEM-512 Encap",
+        "mean_ms": 0.023881580280000713,
+        "std_ms": 0.007225925477021949,
+        "min_ms": 0.022923,
+        "max_ms": 0.345675
+      },
+      "decap": {
+        "name": "ML-KEM-512 Decap",
+        "mean_ms": 0.03210890156000119,
+        "std_ms": 0.00804641934142851,
+        "min_ms": 0.030437,
+        "max_ms": 0.392304
+      },
+      "ciphertext_size": 768
+    },
+    {
+      "variant": "768",
+      "keygen": {
+        "name": "ML-KEM-768 KeyGen",
+        "mean_ms": 0.042810587520000096,
+        "std_ms": 0.005264614187772941,
+        "min_ms": 0.039696,
+        "max_ms": 0.191183
+      },
+      "encap": {
+        "name": "ML-KEM-768 Encap",
+        "mean_ms": 0.040345470760000564,
+        "std_ms": 0.0070233154405383805,
+        "min_ms": 0.038723,
+        "max_ms": 0.639563
+      },
+      "decap": {
+        "name": "ML-KEM-768 Decap",
+        "mean_ms": 0.0518965211200002,
+        "std_ms": 0.00828677801670789,
+        "min_ms": 0.049164,
+        "max_ms": 0.631286
+      },
+      "ciphertext_size": 1088
+    },
+    {
+      "variant": "1024",
+      "keygen": {
+        "name": "ML-KEM-1024 KeyGen",
+        "mean_ms": 0.0692711076399994,
+        "std_ms": 0.033605092346803346,
+        "min_ms": 0.063771,
+        "max_ms": 1.012039
+      },
+      "encap": {
+        "name": "ML-KEM-1024 Encap",
+        "mean_ms": 0.06431869492000004,
+        "std_ms": 0.03136776936159082,
+        "min_ms": 0.060194,
+        "max_ms": 0.790659
+      },
+      "decap": {
+        "name": "ML-KEM-1024 Decap",
+        "mean_ms": 0.07675846956000071,
+        "std_ms": 0.01266031058383462,
+        "min_ms": 0.073019,
+        "max_ms": 0.532159
+      },
+      "ciphertext_size": 1568
+    }
+  ],
+  "aes": {
+    "name": "AES-256-GCM Encrypt",
+    "mean_ms": 0.0007258946799999299,
+    "std_ms": 0.00005863597247165304,
+    "min_ms": 0.000701,
+    "max_ms": 0.005541
+  },
+  "lsb_embed": {
+    "name": "LSB Embed",
+    "mean_ms": 0.02787349664000036,
+    "std_ms": 0.0027251642237907272,
+    "min_ms": 0.025619,
+    "max_ms": 0.09034099999999999
+  },
+  "lsb_extract": {
+    "name": "LSB Extract",
+    "mean_ms": 0.015704001280000008,
+    "std_ms": 0.002451861337106656,
+    "min_ms": 0.015089,
+    "max_ms": 0.281083
+  },
+  "quality": [
+    {
+      "capacity_percent": 10,
+      "psnr_db": 61.12969835538294,
+      "ssim": 0.9999954316194964,
+      "bits_changed_percent": 5.013147989908854
+    },
+    {
+      "capacity_percent": 25,
+      "psnr_db": 57.16417819181892,
+      "ssim": 0.9999886324859291,
+      "bits_changed_percent": 12.492879231770832
+    },
+    {
+      "capacity_percent": 50,
+      "psnr_db": 54.150387530265725,
+      "ssim": 0.9999772076585166,
+      "bits_changed_percent": 25.005849202473957
+    },
+    {
+      "capacity_percent": 75,
+      "psnr_db": 52.39390876356388,
+      "ssim": 0.999965842097189,
+      "bits_changed_percent": 37.47049967447917
+    },
+    {
+      "capacity_percent": 100,
+      "psnr_db": 51.13813356222536,
+      "ssim": 0.9999544135531947,
+      "bits_changed_percent": 50.0342051188151
+    }
+  ],
+  "capacity": [
+    {
+      "message_chars": 100,
+      "total_payload": 1204,
+      "min_dimension": 57
+    },
+    {
+      "message_chars": 500,
+      "total_payload": 1604,
+      "min_dimension": 66
+    },
+    {
+      "message_chars": 1000,
+      "total_payload": 2104,
+      "min_dimension": 75
+    },
+    {
+      "message_chars": 2000,
+      "total_payload": 3104,
+      "min_dimension": 91
+    },
+    {
+      "message_chars": 5000,
+      "total_payload": 6104,
+      "min_dimension": 128
+    }
+  ]
+}
