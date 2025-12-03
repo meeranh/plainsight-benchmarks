@@ -1,0 +1,28 @@
+[package]
+name = "plainsight-bench"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# ML-KEM (Kyber)
+ml-kem = "0.2"
+
+# AES-GCM
+aes-gcm = "0.10"
+
+# Image processing
+image = "0.25"
+
+# TUI
+ratatui = "0.29"
+crossterm = "0.28"
+
+# CLI
+clap = { version = "4", features = ["derive"] }
+
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Random/crypto
+rand = "0.8"
